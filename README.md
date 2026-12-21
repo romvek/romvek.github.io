@@ -46,8 +46,9 @@ I have implemented a couple of small projects utilizing 2 separate devices.
 
 ## 💸 Pays the Bills
 ### 👨🏻‍💻 Information Security Analyst
-- 2014-2016 - Cyber Security Analyst at Bonneville Power; Contractor
-- 2016-2020 - Lead Cyber Security Analyst at Bonneville Power; Contractor
+- 2014-2016 - Cyber Security Analyst at Mosaic451
+- 2016-2020 - Lead Cyber Security Analyst at Mosaic451
+- 2026 - Lead Cyber Security Analyst at UltraViolet Cyber
 
 ### 👨🏻‍💻 Information Security Manager
 - 2020 - Director, MDR Operations at Mosaic451
